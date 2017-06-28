@@ -1,4 +1,4 @@
-sudo netstat -ltnp
+sudo netstat -ltnp <br>
 sudo service apache2 stop
 sudo puppet cert list -all
  puppet cert sign agent1
