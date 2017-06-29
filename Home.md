@@ -4,6 +4,10 @@ sudo puppet cert list -all <br>
  puppet cert sign agent1 <br>
 puppet cert sign --all <br>
 https://docs.puppet.com/puppet/latest/configuration.html#dnsaltnames <br>
-
+sudo service puppet stop
+sudo puppet agent --server puppetmaster.localdomain --waitforcert 20 --test 
 rm -rf /var/lib/puppet/ssl/*
+sudo puppet agent --test
+ Remove all traces of the client on the server
+sudo puppet node clean puppetclient.localdomain
 puppet agent --test----for testing and generating certificates
