@@ -1,19 +1,19 @@
-cd puppet-fundamentals-lab
-vagrant box add trusty64 trusty-server-cloudimg-amd64-vagrant-disk1.box
----------------------
-Booting Slaves
-wiki:
-cd wiki
-vagrant up
-sudo -i
-echo 172.31.0.201 puppetmaster >> /etc/hosts
-cat /etc/hosts
-sudo yum -y install http://yum.puppetlabs.com/puppetlabs-release-el-6.noarch.rpm
-sudo yum -y install puppet
-sudo yum -y install nano
-sudo nano /etc/puppet/puppet.conf
-==>Add  server =puppetmaster under [agent]
-sudo puppet agent --verbose --no-daemonize --onetime
+cd puppet-fundamentals-lab<br>
+vagrant box add trusty64 trusty-server-cloudimg-amd64-vagrant-disk1.box <br>
+---------------------<br>
+Booting Slaves<br>
+wiki:<br>
+cd wiki<br>
+vagrant up <br>
+sudo -i<br>
+echo 172.31.0.201 puppetmaster >> /etc/hosts <br>
+cat /etc/hosts <br>
+sudo yum -y install http://yum.puppetlabs.com/puppetlabs-release-el-6.noarch.rpm <br>
+sudo yum -y install puppet <br>
+sudo yum -y install nano <br>
+sudo nano /etc/puppet/puppet.conf <br>
+==>Add  server =puppetmaster under [agent] <br>
+sudo puppet agent --verbose --no-daemonize --onetime <br>
 
 wikitest:
 cd wikitest
