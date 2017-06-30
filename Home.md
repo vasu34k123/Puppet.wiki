@@ -11,4 +11,7 @@ sudo puppet agent --test
  Remove all traces of the client on the server
 sudo puppet node clean puppetclient.localdomain
 puppet agent --test----for testing and generating certificates<br>
-puppet cert sign agent1
+
+Issue: Exiting; no certificate found and waitforcert is disabled
+Solution) on master do following task.
+          puppet cert sign agent1
