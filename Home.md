@@ -15,3 +15,9 @@ puppet agent --test----for testing and generating certificates<br>
 Issue: Exiting; no certificate found and waitforcert is disabled<br>
 Solution) on master do following task.<br>
           puppet cert sign agent1
+<br>
+
+Invalid command 'SSLEngine', perhaps misspelled or defined by a module not in                                                           [FAILED]
+Resolution) Add yum install mod_ssl
+Or add yum install mod24_ssl
+<br>
