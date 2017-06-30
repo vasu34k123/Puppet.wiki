@@ -10,4 +10,5 @@ rm -rf /var/lib/puppet/ssl/*
 sudo puppet agent --test
  Remove all traces of the client on the server
 sudo puppet node clean puppetclient.localdomain
-puppet agent --test----for testing and generating certificates
+puppet agent --test----for testing and generating certificates<br>
+puppet cert sign agent1
